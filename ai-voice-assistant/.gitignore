@@ -1,0 +1,10 @@
+# Secrets and personal data: never upload these
+.env
+.streamlit/secrets.toml
+notes.db
+
+# Generated files
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
